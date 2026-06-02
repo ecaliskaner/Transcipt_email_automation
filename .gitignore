@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+conversation_transcript.txt
+conversation_transcript_corrected.txt
+models/
+reports/

@@ -1,0 +1,19 @@
+# Add your frequently encountered company and brand names.
+Migros
+A101
+BİM
+ŞOK
+CarrefourSA
+Trendyol
+Hepsiburada
+Getir
+Yemeksepeti
+Türk Telekom
+Turkcell
+Vodafone
+Arçelik
+Beko
+Vestel
+Bosch
+Samsung
+Apple

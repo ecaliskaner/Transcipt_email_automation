@@ -1,0 +1,25 @@
+# One term or phrase per line.
+# Keep this file in UTF-8.
+# Add/remove terms to match your policy.
+amk
+aq
+amina koy
+amına koy
+amcik
+amcık
+orospu
+siktir
+sik
+sikerim
+sikeyim
+yarrak
+yarak
+got
+göt
+pezevenk
+ibne
+piç
+pic
+kahpe
+oc
+oç

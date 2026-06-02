@@ -1,0 +1,28 @@
+# Variants Whisper may produce for Turkish profanity.
+# One normalized variant per line. Add observed errors from your reports.
+amk
+aq
+amina koy
+amına koy
+amina koyayim
+amına koyayım
+aminiza koyayim
+amınıza koyayım
+amaniza koyayim
+amanıza koyayım
+sik
+siktir
+sikeyim
+sikerim
+orospu
+yarrak
+yarak
+got
+göt
+pezevenk
+ibne
+pic
+piç
+kahpe
+oc
+oç

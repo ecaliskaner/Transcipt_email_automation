@@ -1,0 +1,15 @@
+# Add products frequently mentioned in calls.
+yoğurt
+süt
+ayran
+peynir
+tereyağı
+kefir
+su
+ekmek
+telefon
+bilgisayar
+kulaklık
+şarj cihazı
+internet paketi
+fatura

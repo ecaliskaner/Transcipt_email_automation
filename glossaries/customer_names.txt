@@ -1,0 +1,12 @@
+# Add customer names relevant to your own recordings.
+# Do not add sensitive personal data unless you have permission.
+Ahmet
+Ayşe
+Mehmet
+Fatma
+Mustafa
+Zeynep
+Ali
+Elif
+Hüseyin
+Merve
